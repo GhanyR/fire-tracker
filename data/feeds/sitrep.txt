@@ -1,0 +1,20 @@
+*SITREP KARHUTLA NASIONAL*
+Data satelit s.d. 2026-12-05 22:07 WIB (NASA FIRMS)
+Deteksi 24 jam: 907 | 7 hari: 7.921
+Insiden aktif 24 jam: 65 (kritis: 0)
+Provinsi teratas (deteksi 24 jam):
+1. Papua Selatan: 524
+2. Sulawesi Tenggara: 36
+3. Kalimantan Timur: 21
+4. Sumatera Selatan: 71
+5. Maluku Utara: 38
+6. Sulawesi Tengah: 28
+Insiden prioritas tertinggi:
+1. KRH-BOOR Merauke 1 (Papua Selatan) skor 65, 37 deteksi 24j, -7.8696,138.7168
+2. KRH-AC2D Merauke 2 (Papua Selatan) skor 55, 33 deteksi 24j, -8.2533,138.4680
+3. KRH-AULC Merauke 3 (Papua Selatan) skor 53, 26 deteksi 24j, -8.1214,138.6080
+4. KRH-BFFG Merauke 4 (Papua Selatan) skor 52, 36 deteksi 24j, -7.9235,138.7413
+5. KRH-ALBY Merauke 5 (Papua Selatan) skor 51, 24 deteksi 24j, -8.1886,138.6276
+6. KRH-AEDU Merauke 6 (Papua Selatan) skor 50, 24 deteksi 24j, -8.2337,138.5561
+7. KRH-9VXQ Merauke 7 (Papua Selatan) skor 49, 8 deteksi 24j, -8.4108,140.3846
+8. KRH-A0K9 Merauke 8 (Papua Selatan) skor 49, 8 deteksi 24j, -8.3947,140.2843
