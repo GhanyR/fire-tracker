@@ -1,0 +1,20 @@
+*SITREP KARHUTLA NASIONAL*
+Data satelit s.d. 2026-12-19 14:22 WIB (NASA FIRMS)
+Deteksi 24 jam: 376 | 7 hari: 4.861
+Insiden aktif 24 jam: 41 (kritis: 0)
+Provinsi teratas (deteksi 24 jam):
+1. Kalimantan Timur: 87
+2. Papua Selatan: 62
+3. Sulawesi Tengah: 57
+4. Sulawesi Tenggara: 53
+5. Maluku Utara: 52
+6. Kalimantan Selatan: 23
+Insiden prioritas tertinggi:
+1. KRH-12A5K Kutai Kartanegara 1 (Kalimantan Timur) skor 50, 32 deteksi 24j, 0.4116,116.2768
+2. KRH-W6IU Banggai Kepulauan 1 (Sulawesi Tengah) skor 49, 20 deteksi 24j, -1.4803,123.4307
+3. KRH-12JV7 Halmahera Tengah 1 (Maluku Utara) skor 46, 33 deteksi 24j, 0.4844,127.9924
+4. KRH-AGP1 Merauke 1 (Papua Selatan) skor 43, 24 deteksi 24j, -8.2397,138.4501
+5. KRH-12M6D Halmahera Tengah 2 (Maluku Utara) skor 36, 10 deteksi 24j, 0.5088,127.8945
+6. KRH-OJ0R Konawe 1 (Sulawesi Tenggara) skor 35, 9 deteksi 24j, -3.8711,122.4008
+7. KRH-ALBM Merauke 2 (Papua Selatan) skor 35, 8 deteksi 24j, -8.2191,138.3906
+8. KRH-AS9I Merauke 3 (Papua Selatan) skor 32, 10 deteksi 24j, -8.1506,138.2871
